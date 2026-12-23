@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #173B68;
+  --color-navy-dark: #102B4D;
+  --color-navy-soft: #EBF1F8;
+  --color-royal: #3778D5;
+  --color-royal-dark: #2862B8;
+  --color-royal-soft: #EBF3FD;
+  --color-canvas: #F5F7FA;
+  --color-surface: #FFFFFF;
+  --color-success: #19A875;
+  --color-success-soft: #E8F7F1;
+  --color-warning: #F59E0B;
+  --color-warning-soft: #FEF5E6;
+  --color-danger: #DC4545;
+  --color-danger-soft: #FDECEC;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: #F5F7FA;
+  color: #172B4D;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #printable-memo,
+  #printable-memo * {
+    visibility: visible !important;
+  }
+  #printable-memo {
+    position: absolute !important;
+    inset: 0 !important;
+    margin: 0 !important;
+    padding: 24px !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: #FFFFFF !important;
+    width: 100% !important;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

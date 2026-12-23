@@ -1,0 +1,6 @@
+{
+  "name": "CampusResults",
+  "description": "Smart student results management system for engineering colleges with role-based dashboards, configurable SGPA/CGPA calculations, PDF marks memos, analytics, and an AI academic assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
